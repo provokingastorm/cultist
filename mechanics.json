@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "values": [
+    {"name": "timelines", "group": "timeline", "value": 1, "source": "the person's request"},
+    {"name": "sequences may overlap", "group": "markers", "value": false, "source": "the person's request"},
+    {"name": "minimum sequence length", "group": "markers", "value": "1 frame", "source": "string 0x144a40f46 'custom range: end must be after start'"},
+    {"name": "maximum sequences", "group": "markers", "value": 100000, "source": "string 0x144a41bd6 'too many markers (maximum 100000)'"},
+    {"name": "marker snap", "group": "markers", "value": "frame grid", "estimated": true},
+    {"name": "set start key", "group": "controls", "value": "I", "estimated": true},
+    {"name": "set end key", "group": "controls", "value": "O", "estimated": true},
+    {"name": "play/pause key", "group": "controls", "value": "Space", "estimated": true},
+    {"name": "export range mode", "group": "export", "value": "custom startSeconds/endSeconds", "source": "string 0x144a4f9f8 Export Media parameters"},
+    {"name": "batch export", "group": "export", "value": "every ticked sequence, in order", "source": "the person's request; string 0x144a2af10 partOfBatch"},
+    {"name": "filename pattern", "group": "export", "value": "<prefix>_<NN>.<ext>", "estimated": true},
+    {"name": "overwrite existing files", "group": "export", "value": false, "source": "string 0x144a45b50 overwrite:bool=false"},
+    {"name": "CRF", "group": "export", "value": 23, "source": "string 0x144a4f9f8 crf:0..51=23"},
+    {"name": "AAC bitrate", "group": "export", "value": 320, "unit": "kbps", "source": "string 0x144a708d0 presets"},
+    {"name": "PCM audio", "group": "export", "value": "24-bit 48 kHz", "source": "string 0x144a708d0 presets"},
+    {"name": "ProRes profile", "group": "export", "value": "422 standard", "source": "string 0x144a708d0 presets"},
+    {"name": "DNxHR profile", "group": "export", "value": "HQ 8-bit 4:2:2", "source": "string 0x144a708d0 presets"},
+    {"name": "GIF size", "group": "export", "value": "640x360", "source": "string 0x144a708d0 'Looping GIF, 640x360 at 15 fps'"},
+    {"name": "GIF frame rate", "group": "export", "value": 15, "unit": "fps", "source": "string 0x144a708d0"},
+    {"name": "Opus bitrate (WebM)", "group": "export", "value": 192, "unit": "kbps", "estimated": true},
+    {"name": "Motion JPEG quality", "group": "export", "value": "q:v 2", "estimated": true},
+    {"name": "format count", "group": "export", "value": 9, "source": "string 0x144a6af88 format list (subset) plus WebM/MKV"},
+    {"name": "frame export format", "group": "frame export", "value": "PNG, full size", "source": "the person's request; original lists still formats png/jpeg/tiff/bmp (string 0x144a6af88)"},
+    {"name": "frame export enabled", "group": "frame export", "value": "only while paused", "source": "the person's request"},
+    {"name": "frame filename pattern", "group": "frame export", "value": "<prefix>_<NN>.png", "source": "the person's request (same as videos)"},
+    {"name": "frame number step", "group": "frame export", "value": 1, "source": "the person's request"},
+    {"name": "frame numbering continues after files already in the folder", "group": "frame export", "value": true, "estimated": true},
+    {"name": "playback sound", "group": "playback", "value": false, "estimated": true}
+  ]
+}

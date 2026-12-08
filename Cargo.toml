@@ -1,0 +1,23 @@
+[package]
+name = "cutlist"
+version = "0.1.0"
+edition = "2021"
+description = "Load a video, mark sequences on one timeline and export them as new videos."
+
+[dependencies]
+eframe = "0.38"
+rfd = "0.18"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[build-dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+winresource = "0.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = { version = "0.30.13", default-features = false }
+
+[profile.release]
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 2
